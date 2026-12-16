@@ -6,7 +6,7 @@ A brain-computer interface agent: EEG signals in, autonomous decisions out.
 
 It decodes **attention, stress and fatigue** from EEG against your personal baseline, lets **Claude** decide what to do (break, focus mode, breathing exercise, drowsiness alert), and passes every action through a **safety gate**. 11 agents communicate over an async message bus.
 
-**Live preview:** https://hydrapradeep.github.io/brain-agent/
+
 
 ## Pipeline
 
